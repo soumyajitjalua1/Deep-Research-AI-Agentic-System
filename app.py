@@ -306,19 +306,3 @@ else:
     if not are_api_keys_set():
         st.info("⚠️ Please add your OpenAI and Tavily API keys to the .env file before starting research")
 
-# Add instructions at the bottom
-# st.markdown("---")
-# st.markdown("""
-# ### How to use this application:
-
-# 1. Create a `.env` file in the same directory as this script with:
-#    ```
-#    OPENAI_API_KEY=your_openai_key_here
-#    TAVILY_API_KEY=your_tavily_key_here
-#    ```
-# 2. Type your research question in the text area
-# 3. Click "Start Research" and wait for the AI agents to gather and process information
-# 4. Review the final answer, research plan, and source information in the tabs
-
-# For best results, ask specific research questions rather than general topics.
-# """)
